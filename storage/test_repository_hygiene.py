@@ -1,10 +1,9 @@
 from pathlib import Path
 import subprocess
+from unittest import TestCase
 
-from django.test import SimpleTestCase
 
-
-class RuntimeArtifactIgnoreTests(SimpleTestCase):
+class RuntimeArtifactIgnoreTests(TestCase):
     def test_local_database_and_uploaded_media_are_gitignored(self):
         repository_root = Path(__file__).resolve().parents[1]
         generated_paths = (
