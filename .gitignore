@@ -18,3 +18,7 @@ __pycache__/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Local database and uploaded/encrypted runtime data
+/db.sqlite3
+/media/
